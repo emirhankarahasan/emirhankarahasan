@@ -16,11 +16,20 @@ I came to this from game localization. I've worked on the Turkish versions of ga
 
 ### Selected work
 
-| | |
-| --- | --- |
-| **[Loqalit](https://loqalit.com)** | AI agents that review translations inside the running product. It connects to Phrase, Crowdin and GitHub, so teams can stop serious errors before release. |
-| **[MultiGameLoc](https://github.com/emirhankarahasan/MultiGameLoc-LLM)** | Llama 3 8B, fine-tuned for game translation. Training raised its accuracy on Turkish game terms from 4% to 86%. |
-| **[Translation&nbsp;Reporter](https://github.com/emirhankarahasan/Translation-Reporter)** | A desktop tool that shows which strings in a game or app still need translating, and exports them for the team. |
+<table>
+  <tr>
+    <td><b><a href="https://loqalit.com">Loqalit</a></b></td>
+    <td>AI agents that review translations inside the running product. It connects to Phrase, Crowdin and GitHub, so teams can stop serious errors before release.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/emirhankarahasan/MultiGameLoc-LLM">MultiGameLoc</a></b></td>
+    <td>Llama 3 8B, fine-tuned for game translation. Training raised its accuracy on Turkish game terms from 4% to 86%.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/emirhankarahasan/Translation-Reporter">Translation&nbsp;Reporter</a></b></td>
+    <td>A desktop tool that shows which strings in a game or app still need translating, and exports them for the team.</td>
+  </tr>
+</table>
 
 ### What I work with
 
