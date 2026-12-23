@@ -1,42 +1,32 @@
-# Hi there, I'm Emirhan! 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/globe-dark.svg">
+  <img align="left" width="300" src="assets/globe-light.svg" alt="A slowly turning globe drawn in text characters">
+</picture>
 
-I'm a **Localization Specialist** and **Translation & Interpreting** graduate passionate about
-bridging the gap between language and technology. I'm currently diving deeper into Python
-while expanding my knowledge in **Computational Linguistics** and **Natural Language Processing (NLP)**.
+### Hi,&nbsp;I'm&nbsp;Emirhan
 
----
+**Language Engineer & Localization Specialist**<br>
+[LinkedIn](https://www.linkedin.com/in/emirhankarahasan/) &nbsp; [Email](mailto:emirhankarahasann@gmail.com)
 
-## 🚀 What I'm Up To
+I build and evaluate AI for language quality. I co-founded [Loqalit](https://loqalit.com) and led the team behind its AI agents, which find translation errors in live apps.
 
-- **[Loqalit]([https://github.com/loqalit])** — Founder of an AI-powered localization quality assurance
-  (QA) Chrome extension. Currently in public beta, building and scaling the product alongside
-  our founding engineer and COO.
-- **Experimentation** — Regularly using LM Studio to run, test, and experiment with
-  local large language models (LLMs).
+I came to this from game localization. I've worked on the Turkish versions of games like *Dune: Awakening* and *Stoneshard* ([see my credits](https://www.mobygames.com/person/1871114/emirhan-karahasan/)), and I tested the localization of mobile games at GOAT Games.
 
----
+<br clear="left">
 
-## 🛠️ Skills & Tools
+### Selected work
 
-### Languages & Version Control
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+| | |
+| --- | --- |
+| **[Loqalit](https://loqalit.com)** | AI agents that review translations inside the running product. It connects to Phrase, Crowdin and GitHub, so teams can stop serious errors before release. |
+| **[MultiGameLoc](https://github.com/emirhankarahasan/MultiGameLoc-LLM)** | Llama 3 8B, fine-tuned for game translation. Training raised its accuracy on Turkish game terms from 4% to 86%. |
+| **[Translation&nbsp;Reporter](https://github.com/emirhankarahasan/Translation-Reporter)** | A desktop tool that shows which strings in a game or app still need translating, and exports them for the team. |
 
-**Focus Areas:** Localization QA · LLMs · NLP · Computational Linguistics  
-**Tools:** LM Studio · 
+### What I work with
 
----
+**Language quality:** LQA, MQM, terminology, machine translation post-editing<br>
+**AI evaluation:** LLM-as-a-judge, COMET, BLEU, chrF++, test set design<br>
+**Engineering:** Python, PyTorch, Hugging Face, LoRA fine-tuning<br>
+**Platforms:** Phrase, Crowdin, memoQ, Trados, Smartcat
 
-## 🌱 Currently Learning
-
-- Deepening my understanding of Python syntax and advanced concepts
-- Building Python scripts for computational linguistics projects
-
----
-
-## 📫 Let's Connect!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/emirhankarahasan/])
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[emirhankarahasann@gmail.com])
-[![Loqalit](https://img.shields.io/badge/Loqalit-000000?style=for-the-badge&logo=googlechrome&logoColor=white)]([loqalit.com])
+Working on language AI or localization? [I'd like to hear about it.](mailto:emirhankarahasann@gmail.com)
